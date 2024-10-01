@@ -4,3 +4,4 @@
 * Character Controller(movimiento, salto)
 * Third Person Camera
 * Balizas de spawn (agarrar, soltar, reaparecer)
+* Spawn area
